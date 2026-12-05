@@ -31,11 +31,12 @@
 
 #### Highlights
 
-- Developed Stripe Console, an AI agent that helps merchants navigate and manage Stripe.
-- Designed and implemented an agent evaluation framework supporting regression testing, behavioral tuning, and model comparisons. Enabled systematic measurement of production agent quality.
-- Migrated Console and its evaluation suite to flagship LLM models, cutting median agent turn duration by 35% and evaluation suite runtime by 50%. Accomplished through improved concurrency, prompt optimizations and context restructuring. Improvements were validated using the agent eval framework.
-- Optimized the Console system context by introducing prompt cache optimizations, progressive loading of skills and tools using OpenAI Decisions API and knowledge graphs. Reduced token consumption by 28% and TTFT by 1 second.
-- Built a tool that significantly simplified LLM development flow by delegating high level tasks to LLMs, using subagents to parallelize work and communicating to users in plain language and visualizations
+- Owned the backend services for Stripe Console, an AI agent that helps merchants navigate and manage Stripe; load-tested services and helped roll out the product from hundreds of users to over a million users.
+- Designed and implemented an LLM-judge and static-check evaluation framework spanning 900+ cases across Stripe domains, assessing response accuracy and agent behavior.
+- Cut median agent turn duration by 35% and evaluation suite runtime by 50% by migrating Console to flagship LLM models. Improved concurrency, system prompt and context structure, validating improvements with the agent evaluation framework.
+- Optimized Console system context and added progressive skill loading using the OpenAI Decisions API and knowledge graphs, reducing first-turn token consumption by 30% and time to first token by 1 second.
+- Built a development tool that simplified LLM development flow by utilizing orchestration of subagents to parallelize development work and rich canvas artifacts (charts, graphs, visual comparisons, etc)
+- Formally mentored an intern through weekly one-on-ones, PR reviews, formal feedback, and discussions about career growth and impact.
 
 ### Stripe
 
@@ -45,7 +46,7 @@
 - **End date:** 2026
 
 #### Highlights
-- Founding engineer on Checkout Studio; built implementation workflows and LLM integrations that enabled merchants to configure, test, and launch Checkout experiences directly from the Dashboard—replacing integration guesswork with hands-on validation.
+- Founding engineer on Checkout Studio; built implementation workflows and LLM integrations that enabled merchants to configure, test, and launch Checkout experiences directly from the Stripe Dashboard with no guess work involved.
 
 ### D2L
 
@@ -56,10 +57,10 @@
 
 #### Highlights
 
-- Built an OpenAPI specification generator for Brightspace, reducing API discovery and testing time by 90%; partnered with architecture leadership to improve API developer experience.
-- Created a code search and visualization tool using OmniSharp and JavaScript, cutting time to find code by over 50%.
-- Developed an eventing system using SQL Server temporal tables to improve database cost and efficiency; instrumented APIs and SQL queries with OpenTelemetry and Honeycomb to identify and address performance issues.
-- Introduced a feature flag cleanup process that reduced flag inventory by 25%, and built a browser extension to automate configuration and feature flag lookups.
+- Built an OpenAPI specification generator for Brightspace, reducing API discovery and testing time by 90%; partnered with staff engineers to improve API developer experience.
+- Created a code search and visualization tool using OmniSharp and JavaScript, cutting time to find and understand code by over 50%.
+- Planned, implemented, and maintained a production eventing solution using SQL Server temporal tables. Designed the architecture to migrate billions of SQL records to SQS, built a time-windowed export framework for arbitrary data sources and a testing harness, and worked with stakeholders and other teams on adoption. Instrumented APIs and SQL queries with OpenTelemetry and Honeycomb to identify and address performance issues.
+- Introduced a feature flag cleanup process that reduced flag inventory by 25% in two months, and built a browser extension used by over half the developers at the company to automate configuration and feature flag lookups.
 - Organized an internal engineering conference for 200+ attendees and presented to 120+ colleagues on technical debt, time storage, and feature flag management.
 
 ## Education
@@ -80,7 +81,7 @@
 - LLM Integration
 - Agent Architecture
 - Agent Evaluation
-- Prompt/Context Optimization
+- Context Optimization
 - LangGraph
 - Braintrust
 - OpenAI APIs
@@ -112,19 +113,19 @@
 
 ### Knowledge Graph
 - **URL:** https://www.npmjs.com/package/@pureooze/pi-knowledge-graph
-- **Description:** Built an open-source, evidence-backed knowledge graph extension for AI agents, enabling persistent cross-session memory and structured retrieval of facts, decisions, and relationships.
+- **Description:** Launched an evidence-backed knowledge graph extension for AI agents, enabling structured retrieval of memory, key decisions and relationships.
 - **Start date:** 2026
 
 ### Blog
 
 - **URL:** https://pureooze.com/blog
-- **Description:** Personal blog built using 11ty and JavaScript, about topics of interest like how to be productive with AI while maintaining your sanity
+- **Description:** Personal blog built using 11ty and JavaScript, about topics like AI productivity
 - **Start date:** 2024
 
 ### Saka
 
 - **Entity:** lusakasa
-- **Description:** Maintainer of Saka an open source browser search web extension written in Preact/React with 2000+ concurrent users
+- **Description:** Maintainer of Saka, open source browser search web extension written in Preact/React with 2000+ concurrent users
 - **URL:** https://github.com/lusakasa/saka
 - **Start date:** 2018
 - **End date:** 2023
