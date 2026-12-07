@@ -33,8 +33,8 @@
 
 - Developed Stripe Console, an AI agent that helps merchants navigate and manage Stripe.
 - Designed and implemented an agent evaluation framework supporting regression testing, behavioral tuning, and model comparisons. Enabled systematic measurement of production agent quality.
-- Migrated Console and its evaluation suite to flagship LLM models, cutting median agent turn duration by 35% and evaluation suite runtime by 50%. Accomplished through improved concurrency, prompt optimizations and context restructuring. Improvements were validated using the agent eval framework.
-- Optimized the Console system context by introducing prompt cache optimizations, progressive loading of skills and tools using OpenAI Decisions API and knowledge graphs. Reduced token consumption by 28% and TTFT by 1 second.
+- Migrated Console and its evaluation suite to flagship LLM models, cutting median agent turn duration and evaluation suite runtime. Accomplished through improved concurrency, prompt optimizations and context restructuring. Improvements were validated using the agent eval framework.
+- Optimized the Console system context by introducing prompt cache optimizations, progressive loading of skills and tools. Reduced token consumption and TTFT.
 - Built a tool that significantly simplified LLM development flow by delegating high level tasks to LLMs, using subagents to parallelize work and communicating to users in plain language and visualizations
 
 ### Stripe
